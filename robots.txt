@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://penguinmama-music.vercel.app/sitemap.xml
+Sitemap: https://penguinmama-music.vercel.app/sitemap_index.xml
